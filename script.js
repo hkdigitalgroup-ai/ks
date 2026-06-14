@@ -1,0 +1,1 @@
+document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",e=>{const t=document.querySelector(a.getAttribute("href"));if(t){e.preventDefault();window.scrollTo({top:t.offsetTop-70,behavior:"smooth"})}}));
